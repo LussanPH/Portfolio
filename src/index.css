@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: dark;
+  --bg: #0a0d14;
+  --surface: #111623;
+  --surface-2: #182032;
+  --line: #263044;
+  --fg: #eef1f8;
+  --muted: #9ca7bd;
+  --accent: #5eead4;
+  --accent-fg: #04201c;
+  --danger: #fca5a5;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #eef1f5;
+  --line: #d9dee7;
+  --fg: #101623;
+  --muted: #4a5468;
+  --accent: #0f6f68;
+  --accent-fg: #ffffff;
+  --danger: #b91c1c;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-danger: var(--danger);
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-fg);
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line bg-surface p-6;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-surface-2 px-2.5 py-1 font-mono text-xs text-fg;
+  }
+
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-accent-fg hover:brightness-110 disabled:cursor-wait disabled:opacity-70;
+  }
+
+  .btn-ghost {
+    @apply border border-line text-fg hover:border-accent hover:text-accent;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-line bg-bg px-3.5 py-2.5 text-base text-fg aria-[invalid=true]:border-danger;
+  }
+}
+
+.hero-glow {
+  background-image:
+    radial-gradient(40rem 24rem at 80% 10%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%),
+    radial-gradient(32rem 20rem at 0% 40%, color-mix(in srgb, #6366f1 12%, transparent), transparent 70%);
+}
+
+.cursor {
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .cursor {
+    animation: none;
+  }
+}

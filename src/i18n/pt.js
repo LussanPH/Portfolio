@@ -1,0 +1,28 @@
+export default {
+  skip: 'Pular para o conteúdo',
+  nav: { about: 'Sobre', skills: 'Habilidades', projects: 'Projetos', experience: 'Experiência', contact: 'Contato', menu: 'Abrir menu', close: 'Fechar menu', cv: 'Baixar CV', theme: 'Alternar tema claro/escuro', language: 'Idioma', main: 'Navegação principal' },
+  hero: { available: 'Disponível para oportunidades', now: 'Agora:', projects: 'Ver projetos', contact: 'Fale comigo', avatarAlt: 'Foto de perfil de Pedro Luna no GitHub', terminalLabel: 'Exemplo de requisição à minha API de perfil' },
+  terminal: { command: 'curl localhost:8000/sobre', keys: { name: 'nome', role: 'cargo', data: 'dados', ai: 'ia', available: 'disponivel' } },
+  stats: { production: 'API em produção', current: 'experiências atuais', research: 'grupos de pesquisa', repos: 'repositórios públicos' },
+  about: { eyebrow: 'Sobre', title: 'Quem sou e onde quero chegar', objective: 'Objetivo', education: 'Formação', languages: 'Idiomas' },
+  skills: { eyebrow: 'Habilidades', title: 'Competências técnicas', subtitle: 'Cada tecnologia aponta para onde eu a usei.', core: 'Stack principal', coreText: 'Do banco de dados à interface, com Python no backend e React no frontend.', usedIn: 'usado em' },
+  github: { title: 'GitHub ao vivo', offline: 'GitHub (dados salvos)', repos: 'repositórios', followers: 'seguidores', languages: 'Linguagens por repositório', lastPush: 'Último push', profile: 'Ver perfil' },
+  projects: { eyebrow: 'Projetos', title: 'Estudos de caso', subtitle: 'O problema, o que construí e o resultado.', problem: 'Problema', solution: 'Solução', result: 'Resultado', role: 'Meu papel', flow: 'Fluxo da arquitetura', code: 'Código', demo: 'Ver no ar', more: 'Mais no GitHub', all: 'Ver todos no GitHub' },
+  experience: { eyebrow: 'Trajetória', title: 'Experiência, pesquisa e extensão', present: 'Atual', work: 'Profissional', research: 'Pesquisa' },
+  contact: {
+    eyebrow: 'Contato', title: 'Vamos conversar?', subtitle: 'Vagas, projetos ou uma troca de ideias: sua mensagem chega direto no meu e-mail.',
+    name: 'Nome', email: 'Seu e-mail', subject: 'Assunto', optional: 'opcional', message: 'Mensagem', send: 'Enviar mensagem', sending: 'Enviando…',
+    success: 'Mensagem enviada! Responderei no e-mail que você informou.',
+    failure: 'Não foi possível enviar agora. Tente novamente em instantes ou me chame no LinkedIn.',
+    tooFast: 'Foi rápido demais! Aguarde alguns segundos e envie novamente.',
+    fix: 'Revise os campos destacados.',
+    elsewhere: 'Também estou em',
+    errors: {
+      name: 'Informe um nome com 2 a 100 caracteres.',
+      email: 'Informe um e-mail válido.',
+      subject: 'O assunto pode ter até 150 caracteres.',
+      message: 'A mensagem deve ter de 10 a 5000 caracteres.',
+    },
+  },
+  footer: { built: 'Feito com React + Vite. Formulário via função Python serverless no Vercel.', source: 'Código do site', top: 'Voltar ao topo' },
+}

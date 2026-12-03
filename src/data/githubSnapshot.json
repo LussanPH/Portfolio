@@ -1,0 +1,31 @@
+{
+  "publicRepos": 25,
+  "followers": 20,
+  "languages": [
+    {
+      "name": "Python",
+      "count": 14
+    },
+    {
+      "name": "HTML",
+      "count": 2
+    },
+    {
+      "name": "JavaScript",
+      "count": 1
+    },
+    {
+      "name": "Java",
+      "count": 1
+    },
+    {
+      "name": "C",
+      "count": 1
+    }
+  ],
+  "lastPush": {
+    "repo": "NoteAlerta",
+    "date": "2026-11-26T12:20:52Z",
+    "url": "https://github.com/LussanPH/NoteAlerta"
+  }
+}

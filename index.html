@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pedro Luna — Desenvolvedor Full Stack Júnior (Python e React)</title>
+    <meta name="description" content="Portfólio de Pedro Luna: APIs REST com FastAPI, interfaces em React e integração de LLMs em produtos reais. Fortaleza, CE." />
+    <link rel="icon" href="public/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pedro Luna — Desenvolvedor Full Stack Júnior" />
+    <meta property="og:description" content="Python, FastAPI, React e LLMs. Conheça os projetos e entre em contato." />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Aplica o tema salvo antes da primeira pintura, para não piscar.
+      try {
+        var saved = localStorage.getItem('theme')
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

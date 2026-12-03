@@ -1,0 +1,28 @@
+export default {
+  skip: 'Skip to content',
+  nav: { about: 'About', skills: 'Skills', projects: 'Projects', experience: 'Experience', contact: 'Contact', menu: 'Open menu', close: 'Close menu', cv: 'Download CV', theme: 'Toggle light/dark theme', language: 'Language', main: 'Main navigation' },
+  hero: { available: 'Open to opportunities', now: 'Now:', projects: 'See projects', contact: 'Get in touch', avatarAlt: "Pedro Luna's GitHub profile picture", terminalLabel: 'Sample request to my profile API' },
+  terminal: { command: 'curl localhost:8000/about', keys: { name: 'name', role: 'role', data: 'data', ai: 'ai', available: 'available' } },
+  stats: { production: 'API in production', current: 'current positions', research: 'research groups', repos: 'public repositories' },
+  about: { eyebrow: 'About', title: "Who I am and where I'm heading", objective: 'Goal', education: 'Education', languages: 'Languages' },
+  skills: { eyebrow: 'Skills', title: 'Technical skills', subtitle: 'Each technology points to where I used it.', core: 'Core stack', coreText: 'From database to interface, with Python on the backend and React on the frontend.', usedIn: 'used in' },
+  github: { title: 'Live from GitHub', offline: 'GitHub (saved data)', repos: 'repositories', followers: 'followers', languages: 'Languages by repository', lastPush: 'Latest push', profile: 'View profile' },
+  projects: { eyebrow: 'Projects', title: 'Case studies', subtitle: 'The problem, what I built and the outcome.', problem: 'Problem', solution: 'Solution', result: 'Outcome', role: 'My role', flow: 'Architecture flow', code: 'Code', demo: 'Live site', more: 'More on GitHub', all: 'See everything on GitHub' },
+  experience: { eyebrow: 'Journey', title: 'Experience, research and outreach', present: 'Present', work: 'Work', research: 'Research' },
+  contact: {
+    eyebrow: 'Contact', title: "Let's talk", subtitle: 'Roles, projects or just exchanging ideas: your message goes straight to my inbox.',
+    name: 'Name', email: 'Your email', subject: 'Subject', optional: 'optional', message: 'Message', send: 'Send message', sending: 'Sending…',
+    success: "Message sent! I'll reply to the email you provided.",
+    failure: "Couldn't send it right now. Please try again shortly or reach me on LinkedIn.",
+    tooFast: 'That was quick! Wait a few seconds and send it again.',
+    fix: 'Please check the highlighted fields.',
+    elsewhere: "I'm also on",
+    errors: {
+      name: 'Enter a name with 2 to 100 characters.',
+      email: 'Enter a valid email address.',
+      subject: 'The subject can have up to 150 characters.',
+      message: 'The message must have 10 to 5000 characters.',
+    },
+  },
+  footer: { built: 'Built with React + Vite. Contact form powered by a Python serverless function on Vercel.', source: 'Site source', top: 'Back to top' },
+}
